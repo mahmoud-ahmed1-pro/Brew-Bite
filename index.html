@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew & Bite</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header & Navbar -->
+    <header>
+        <div class="logo">Brew & Bite</div>
+        
+        <!-- Hamburger Menu Button -->
+        <div class="menu-toggle" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+        </ul>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1>Morning Aroma Starts Here</h1>
+                        <p>Specialty coffee and freshly baked goods made with love to give you an energizing day.</p>
+                        <div class="hero-btn">
+                            <a href="#menu" class="btn-primary">Explore Menu</a>
+                            <a href="#contact" class="btn-secondary">Book a Table</a>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <img src="img/hero.jpg" alt="Coffee and Pastry">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <br>
+        <hr>
+
+        <!-- Menu Section -->
+        <section id="menu" class="menu-section">
+            <div class="container">
+
+                <div class="section-title">
+                    <h2>Our Signature Menu</h2>
+                    <p>Explore our carefully crafted coffee and fresh daily pastries.</p>
+                </div>
+
+                <div class="menu-categories">
+                    <button class="cat-btn active" data-filter="all">All</button>
+                    <button class="cat-btn" data-filter="coffee">Coffee</button>
+                    <button class="cat-btn" data-filter="bakery">Bakery</button>
+                    <button class="cat-btn" data-filter="drinks">Cold Drinks</button>
+                </div>
+
+                <div class="menu-grid">
+
+                    <!-- Coffee Category -->
+                    <div class="menu-card" data-category="coffee">
+                        <img src="img/cramel latte.jpg" alt="Caramel Latte">
+                        <div class="menu-info">
+                            <h3>Caramel Latte</h3>
+                            <p>Espresso with steamed milk and rich caramel syrup.</p>
+                            <span class="price">$4.50</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-card" data-category="coffee">
+                        <img src="img/classic cappuccino.jpg" alt="Classic Cappuccino">
+                        <div class="menu-info">
+                            <h3>Classic Cappuccino</h3>
+                            <p>Rich espresso topped with a deep layer of velvety foam.</p>
+                            <span class="price">$4.00</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-card" data-category="coffee">
+                        <img src="img/Spanish Latte.jpg" alt="Spanish Latte">
+                        <div class="menu-info">
+                            <h3>Spanish Latte</h3>
+                            <p>Smooth espresso mixed with sweet condensed milk.</p>
+                            <span class="price">$4.80</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-card" data-category="coffee">
+                        <img src="img/black coffee americano cup.jpg" alt="Caffe Americano">
+                        <div class="menu-info">
+                            <h3>Caffe Americano</h3>
+                            <p>Espresso shots diluted with hot water for a bold flavor.</p>
+                            <span class="price">$3.50</span>
+                        </div>
+                    </div>
+
+                    <!-- Bakery Category -->
+                    <div class="menu-card" data-category="bakery">
+                        <img src="img/fresh flaky butter croissant bakery.jpg" alt="Butter Croissant">
+                        <div class="menu-info">
+                            <h3>Butter Croissant</h3>
+                            <p>Flaky, golden-brown layers baked fresh every morning.</p>
+                            <span class="price">$3.00</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-card" data-category="bakery">
+                        <img src="img/double chocolate muffin bakery.jpg" alt="Chocolate Muffin">
+                        <div class="menu-info">
+                            <h3>Chocolate Muffin</h3>
+                            <p>Double chocolate muffin loaded with rich cocoa chunks.</p>
+                            <span class="price">$3.50</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-card" data-category="bakery">
+                        <img src="img/blueberry cheesecake slice cafe.jpg" alt="Blueberry Cheesecake">
+                        <div class="menu-info">
+                            <h3>Blueberry Cheesecake</h3>
+                            <p>Creamy cheesecake topped with fresh sweet blueberries.</p>
+                            <span class="price">$5.20</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-card" data-category="bakery">
+                        <img src="img/cinnamon roll with cream cheese glaze.jpg" alt="Cinnamon Roll">
+                        <div class="menu-info">
+                            <h3>Cinnamon Roll</h3>
+                            <p>Soft dough swirled with cinnamon and cream cheese glaze.</p>
+                            <span class="price">$4.00</span>
+                        </div>
+                    </div>
+
+                    <!-- Cold Drinks Category -->
+                    <div class="menu-card" data-category="drinks">
+                        <img src="img/iced matcha green tea latte aesthetic.jpg" alt="Iced Matcha">
+                        <div class="menu-info">
+                            <h3>Iced Matcha</h3>
+                            <p>Premium Japanese matcha powder with cold creamy milk.</p>
+                            <span class="price">$5.00</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-card" data-category="drinks">
+                        <img src="img/iced spanish latte glass with ice.jpg" alt="Iced Spanish Latte">
+                        <div class="menu-info">
+                            <h3>Iced Spanish Latte</h3>
+                            <p>Chilled espresso with condensed milk and ice cubes.</p>
+                            <span class="price">$4.80</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-card" data-category="drinks">
+                        <img src="img/passion fruit mojito refreshing drink.jpg" alt="Passion Fruit Mojito">
+                        <div class="menu-info">
+                            <h3>Passion Fruit Mojito</h3>
+                            <p>Refreshing blend of mint, lime, and tropical passion fruit.</p>
+                            <span class="price">$4.50</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-card" data-category="drinks">
+                        <img src="img/iced americano coffee glass.jpg" alt="Iced Americano">
+                        <div class="menu-info">
+                            <h3>Iced Americano</h3>
+                            <p>Classic chilled espresso poured over crystal clear ice.</p>
+                            <span class="price">$3.80</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-image">
+                        <img src="img/about.jpg" alt="About Brew & Bite">
+                    </div>
+                    <div class="about-text">
+                        <h2>A Story of Passion and Perfect Brew</h2>
+                        <p>Founded with a deep love for specialty coffee and artisanal baking, Brew & Bite is more than
+                            just a café. It's a sanctuary crafted for coffee lovers and friends to gather, relax, and
+                            savor exceptional flavors.</p>
+                        <p>Every single bean is ethically sourced and roasted to perfection, paired daily with freshly
+                            baked pastries made from scratch.</p>
+                        <a href="#menu" class="btn-primary">Discover More</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews Section -->
+        <section id="reviews" class="reviews-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>What Our Customers Say</h2>
+                    <p>Real feedback from our beloved coffee community.</p>
+                </div>
+                <div class="reviews-grid">
+                    <div class="review-card">
+                        <p>"The absolute best caramel latte in town! The atmosphere is cozy, and the staff is incredibly
+                            welcoming."</p>
+                        <div class="reviewer-info">
+                            <h4>Sarah Jenkins</h4>
+                            <span>Coffee Enthusiast</span>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <p>"Their butter croissants taste like you're sitting right in the middle of Paris. Fresh,
+                            flaky, and delicious!"</p>
+                        <div class="reviewer-info">
+                            <h4>Michael Smith</h4>
+                            <span>Food Blogger</span>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <p>"A wonderful spot to work or catch up with friends. The iced matcha is my absolute daily
+                            go-to drink."</p>
+                        <div class="reviewer-info">
+                            <h4>Layla Ahmed</h4>
+                            <span>Regular Customer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Get In Touch</h2>
+                    <p>Have questions or want to reserve a table? Drop us a message.</p>
+                </div>
+                <div class="contact-box">
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <div class="container">
+                <p>&copy; Mahmoud Elnajjar. All Rights Reserved.</p>
+            </div>
+        </footer>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
